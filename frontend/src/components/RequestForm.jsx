@@ -17,7 +17,7 @@ const RequestForm = () => {
       alert('Request created');
       // redirect to dashboard
       window.location.href = '/dashboard';
-    } catch (err) {
+    } catch {
       alert('Failed to create request');
     }
   };

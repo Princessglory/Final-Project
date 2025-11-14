@@ -12,6 +12,7 @@ const Register = () => {
       api.defaults.headers.common['Authorization'] = `Bearer ${res.data.token}`;
       window.location.href = '/dashboard';
     } catch (err) {
+      console.error(err);
       alert('Registration failed');
     }
   };
